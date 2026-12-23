@@ -12,7 +12,6 @@
 [Google Scholar](https://scholar.google.com/citations?user=7YzW4ZUAAAAJ&hl=en)
 
 #### 📫 How to reach me
-- Twitter: [@cwerner76](https://twitter.com/cwerner76)
 - LinkedIn: [Christian Werner](https://www.linkedin.com/in/christian-werner-01/)
 
 <!--
